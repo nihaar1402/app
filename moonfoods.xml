@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PAD_File>
+  <Company_Info>
+    <Company_Name>Oyelabs</Company_Name>
+    <Company_WebSite_URL>https://oyelabs.com/</Company_WebSite_URL>
+    <Contact_Info>myoyelabs@gmail.com</Contact_Info>
+  </Company_Info>
+
+  <Program_Info>
+    <Program_Name>MoonFoods</Program_Name>
+    <Program_Version>1.2.0</Program_Version>
+    <Program_Release_Month>10</Program_Release_Month>
+    <Program_Release_Day>06</Program_Release_Day>
+    <Program_Release_Year>2025</Program_Release_Year>
+    <Program_Cost>Free</Program_Cost>
+    <Program_Type>Android Application</Program_Type>
+    <Program_Category>Food & Drink</Program_Category>
+  </Program_Info>
+
+  <Program_Description>
+    <Char_Desc_80>Find great food deals and restaurant offers nearby.</Char_Desc_80>
+    <Char_Desc_250>We make food delivery more interesting — discover great restaurant deals, testy and healthy dishes, and bring a restaurant experience into your home.</Char_Desc_250>
+    <Char_Desc_2000>MoonFoods makes food delivery more exciting and convenient. Explore restaurants near you, enjoy tasty and healthy dishes, and grab exclusive deals every day. With MoonFoods, you can easily find, order, and enjoy your favorite meals from the comfort of your home. Discover new tastes, support local eateries, and elevate your dining experience with our simple and user-friendly app.</Char_Desc_2000>
+  </Program_Description>
+
+  <Download_Info>
+    <Download_URL>https://play.google.com/store/apps/details?id=com.moonfoods.app&amp;pcampaignid=web_share</Download_URL>
+    <File_Size_K>0</File_Size_K>
+  </Download_Info>
+
+  <Application_URLs>
+    <Application_Info_URL>https://play.google.com/store/apps/details?id=com.moonfoods.app</Application_Info_URL>
+  </Application_URLs>
+
+  <Language_Info>
+    <Language_Supported>English</Language_Supported>
+  </Language_Info>
+
+  <System_Requirements>
+    <Operating_System>Android 8.0 and above</Operating_System>
+    <Hardware_Requirements>Internet connection required</Hardware_Requirements>
+  </System_Requirements>
+
+  <Author_Info>
+    <Author_Name>Oyelabs</Author_Name>
+    <Author_Email>myoyelabs@gmail.com</Author_Email>
+    <Author_Website>https://oyelabs.com/</Author_Website>
+  </Author_Info>
+</PAD_File>
