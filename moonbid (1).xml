@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>4.0</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>Oyelabs PAD Generator</MASTER_PAD_EDITOR>
+    <MASTER_PAD_EDITOR_URL>https://oyelabs.com/</MASTER_PAD_EDITOR_URL>
+  </MASTER_PAD_VERSION_INFO>
+
+  <Company_Info>
+    <Company_Name>Oyelabs Technologies Pvt. Ltd.</Company_Name>
+    <Address_1>H 400, Bahubali Colony</Address_1>
+    <Address_2>Moti Nagar Ward</Address_2>
+    <City>Sagar</City>
+    <State_Province>Madhya Pradesh</State_Province>
+    <Zip_Postal_Code>470001</Zip_Postal_Code>
+    <Country>India</Country>
+    <Company_WebSite_URL>https://oyelabs.com/uber-clone/</Company_WebSite_URL>
+    <Contact_Info>
+      <Contact_First_Name>Oyelabs</Contact_First_Name>
+      <Contact_Last_Name>Support</Contact_Last_Name>
+      <Contact_Email>grow@oyelabs.com</Contact_Email>
+      <Contact_Phone>+91 70425 81278</Contact_Phone>
+    </Contact_Info>
+  </Company_Info>
+
+  <Program_Info>
+    <Program_Name>MoonBid</Program_Name>
+    <Program_Version>1.0</Program_Version>
+    <Program_Release_Year>2025</Program_Release_Year>
+    <Program_Cost_Dollars>0.00</Program_Cost_Dollars>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Release_Status>Initial Release</Program_Release_Status>
+    <Program_OS_Support>Android</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Category_Class>Maps &amp; Navigation</Program_Category_Class>
+    <Program_Specific_Category>On-Demand Taxi Booking</Program_Specific_Category>
+    <Program_File_Size_MB>30</Program_File_Size_MB>
+
+    <Program_URLs>
+      <Application_URLs>
+        <Application_Info_URL>https://oyelabs.com/uber-clone/</Application_Info_URL>
+        <Application_Download_URL>https://play.google.com/store/apps/details?id=com.moonbid.user</Application_Download_URL>
+        <Application_Screenshot_URL>https://oyelabs.com/wp-content/uploads/2025/10/moonbid-app-screenshot.png</Application_Screenshot_URL>
+        <Application_EULA_URL>https://oyelabs.com/uber-clone/</Application_EULA_URL>
+      </Application_URLs>
+    </Program_URLs>
+
+    <Program_Descriptions>
+      <English>
+        <Keywords>MoonBid, taxi booking app, Uber clone, on-demand app, ride bidding app, Oyelabs, Android taxi app</Keywords>
+        <Char_Desc_45>Bid your ride, your price with MoonBid!</Char_Desc_45>
+        <Char_Desc_80>MoonBid lets users book rides through a smart bidding system with transparency and choice.</Char_Desc_80>
+        <Char_Desc_250>MoonBid is a next-gen taxi booking app built by Oyelabs, featuring an innovative bidding system that empowers users to choose competitive ride prices. Experience affordability, accountability, and smooth travel.</Char_Desc_250>
+        <Char_Desc_450>MoonBid revolutionizes the taxi booking experience by integrating a real-time bidding system. Built by Oyelabs Technologies, MoonBid ensures transparency, passenger control, and competitive fares. With features like live tracking, secure payments, and driver ratings, it redefines urban mobility and empowers both riders and drivers for a better on-demand experience.</Char_Desc_450>
+      </English>
+    </Program_Descriptions>
+  </Program_Info>
+
+  <Permissions_And_Requirements>
+    <System_Requirements>Android 8.0 and above</System_Requirements>
+    <Permissions>Location, Network, Notifications, Storage</Permissions>
+  </Permissions_And_Requirements>
+
+  <Support_Info>
+    <Support_Email>myoyelabs@gmail.com</Support_Email>
+    <Support_Phone>+91 70425 81278</Support_Phone>
+    <Support_URL>https://oyelabs.com/uber-clone/</Support_URL>
+  </Support_Info>
+
+  <Program_Sales_Info>
+    <Currency>USD</Currency>
+    <Registration_URL>https://oyelabs.com/uber-clone/</Registration_URL>
+  </Program_Sales_Info>
+
+  <File_Info>
+    <File_Name>com.moonbid.user.apk</File_Name>
+    <File_Size_Bytes>31457280</File_Size_Bytes>
+    <File_Status>Stable</File_Status>
+    <File_Date>2025-10-11</File_Date>
+  </File_Info>
+
+  <Notes>
+    <Note>This PAD file was generated on 2025-10-15 for Oyelabs Technologies’ MoonBid app.</Note>
+    <Note>All information verified from Google Play Store listing.</Note>
+  </Notes>
+</XML_DIZ_INFO>
